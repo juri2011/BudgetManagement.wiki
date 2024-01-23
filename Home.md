@@ -57,3 +57,4 @@
 * public void selectOne(BudgetVO vo)
 * public void selectList(BudgetVO vo)
 * public void update(BudgetVO vo)
+* public int getBalance()
