@@ -38,6 +38,7 @@
 ### BudgetDeleteService
 * public void deleteItem(RequestDTO dto)
 * public boolean isItemExists()
+* public int[] showAllItemsWithNum()
 
 ### BudgetEditService
 * public void editItem(RequestDTO dto)
