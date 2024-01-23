@@ -23,6 +23,7 @@
 ### BudgetVO
 * private int contentNum
 * private int balance(기록 당시 잔액)
+* private int money(추가 옞ㅇ)
 * private String desc(수정 예정. "수입"/"지출" 두 가지의 값만 들어올 예정)
 * private Date addDate(수정 예정)
 * private String memo
