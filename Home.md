@@ -30,3 +30,25 @@
 ### BudgetDAO
 * private static int balance(총 잔액 기록: 기본값 0)
 * private Static Map<Integer, BudgetVO> budMap
+
+## 메소드명
+### BudgetAddService
+* public void addItem(RequestDTO dto)
+
+### BudgetDeleteService
+* public void deleteItem(RequestDTO dto)
+
+### BudgetEditService
+* public void editItem(RequestDTO dto)
+
+### BudgetInfoService
+* public void infoItem(RequestDTO dto)
+
+### BudgetListService
+* public void listItem(RequestDTO dto)
+
+### BudgetDAO
+* public void insert(BudgetVO vo)
+* public void selectOne(BudgetVO vo)
+* public void selectList(BudgetVO vo)
+* public void update(BudgetVO vo)
