@@ -13,6 +13,7 @@
 ## 데이터명
 
 ### RequestDTO
+
 * private int contentNum
 * private String desc(수정 예정. "income"/"expense" 두 가지의 값만 들어올 예정)
 * private int money(추가 예정)
