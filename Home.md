@@ -37,9 +37,11 @@
 
 ### BudgetDeleteService
 * public void deleteItem(RequestDTO dto)
+* public boolean isItemExists()
 
 ### BudgetEditService
 * public void editItem(RequestDTO dto)
+* public boolean isItemExists()
 
 ### BudgetInfoService
 * public void infoIncome()
