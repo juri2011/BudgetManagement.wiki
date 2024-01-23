@@ -47,7 +47,7 @@
 * public void infoMemo(String memo)
 
 ### BudgetListService
-* public void listItem(RequestDTO dto)
+* public void list()
 
 ### BudgetDAO
 * public void insert(BudgetVO vo)
