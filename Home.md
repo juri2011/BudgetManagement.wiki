@@ -42,7 +42,9 @@
 * public void editItem(RequestDTO dto)
 
 ### BudgetInfoService
-* public void infoItem(RequestDTO dto)
+* public void infoIncome(RequestDTO dto)
+* public void infoExpense(RequestDTO dto)
+* public void infoMemo(RequestDTO dto)
 
 ### BudgetListService
 * public void listItem(RequestDTO dto)
