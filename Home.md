@@ -36,7 +36,7 @@
 * public void addItem(RequestDTO dto)
 
 ### BudgetDeleteService
-* public void deleteItem(RequestDTO dto)
+* public void deleteItem(int contentNum)
 * public boolean isItemExists()
 * public int[] showAllItemsWithNum()
 
