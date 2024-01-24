@@ -61,4 +61,5 @@
 * public int getBalance()
 
 ### RequestDTO
-public RequestDTO(int contentNum, String desc, int money, memo, Date addDate);
+생성자
+* public RequestDTO(int contentNum, String desc, int money, memo, Date addDate);
