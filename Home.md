@@ -59,6 +59,9 @@
 * public void selectList(BudgetVO vo)
 * public void update(BudgetVO vo)
 * public int getBalance()
+* public boolean isMapEmpty()
+* public void remove(int contentNum)
+
 
 ### RequestDTO
 생성자
