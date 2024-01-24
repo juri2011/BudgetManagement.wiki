@@ -59,3 +59,6 @@
 * public void selectList(BudgetVO vo)
 * public void update(BudgetVO vo)
 * public int getBalance()
+
+### RequestDTO
+public RequestDTO(int contentNum, String desc, int money, memo, Date addDate);
