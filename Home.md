@@ -38,12 +38,12 @@
 
 ### BudgetDeleteService
 * public void deleteItem(int contentNum)
-* public boolean isItemExists()
+* public boolean isItemEmpty()
 * public int[] showAllItemsWithNum()
 
 ### BudgetEditService
 * public void editItem(RequestDTO dto)
-* public boolean isItemExists()
+* public boolean isItemEmpty()
 
 ### BudgetInfoService
 * public void infoIncome()
